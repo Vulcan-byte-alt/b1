@@ -1,0 +1,10 @@
+{
+  "exchange": "paper",
+  "strategy": "dca",
+  "symbol": "BTC-USD",
+  "starting_cash": 10000,
+  "strategy_params": {
+    "base_amount": 100,
+    "interval_minutes": 5
+  }
+}
